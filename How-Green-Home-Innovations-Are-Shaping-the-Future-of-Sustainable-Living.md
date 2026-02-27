@@ -10,8 +10,8 @@ Some key elements of eco-friendly house construction include:
 * Water Conservation: Rainwater harvesting systems, water-efficient appliances, and drought-tolerant landscaping reduce the overall water consumption of a home.
 * Smart Technologies: Integrating smart home devices that control lighting, heating, and cooling systems based on real-time data can significantly reduce energy usage.
 ### How Green Home Innovations Are Making an Impact
-<br>**1. Energy Efficiency at Its Best**</br>
-One of the most significant benefits of green home innovations is improved energy efficiency. With innovations such as solar panels, advanced insulation materials, and energy-efficient appliances, homeowners can drastically reduce their energy consumption. For example, homes with solar panels can generate their electricity, leading to reduced reliance on traditional energy sources and a lower monthly utility bill.
+<br>**1. Energy Efficiency at Its Best**
+<br>One of the most significant benefits of green home innovations is improved energy efficiency. With innovations such as solar panels, advanced insulation materials, and energy-efficient appliances, homeowners can drastically reduce their energy consumption. For example, homes with solar panels can generate their electricity, leading to reduced reliance on traditional energy sources and a lower monthly utility bill.
 Smart thermostats and lighting systems also play a vital role in reducing energy use. These systems can be programmed to automatically adjust based on occupancy and weather conditions, ensuring that energy is only used when necessary.
 **2. Enhanced Indoor Air Quality**
 Another important aspect of green home innovations is their ability to improve indoor air quality. Many eco-friendly homes incorporate natural ventilation systems that allow fresh air to circulate throughout the home, reducing the need for air conditioning and improving overall comfort. In addition, sustainable materials such as low-VOC paints and finishes prevent harmful chemicals from being released into the air, creating a healthier living environment.
